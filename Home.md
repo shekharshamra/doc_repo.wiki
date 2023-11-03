@@ -1,7 +1,33 @@
-Ask about aspirations. Ask team members: What do you love doing? What do you loathe doing? What are your career goals? How can I support you? Some people prefer to build their subject matter expertise, others prefer to lead others. Make it a point to know each individual's aspirations and help them find opportunities to thrive. Recognize successes frequently and individually.
-Make developing others a sizable part of your role. Managers who see themselves as talent developers take it seriously. They look for ways to cultivate rich experiences to help others grow. They import and export talent. Hoarding talent is not in their vocabulary. People want to work for them because they know they will learn through stretch experiences. Being a talent steward benefits you, your team and the organization.
-Identify and develop potential. Potential is the capability to succeed in increasingly complex and broad leadership roles in the future. Your high potential current and emerging leaders can move across teams, functions, business units and market groups, finding success regardless of whether they have done a similar job in the past. Your role is to develop them through targeted assignments and experiences, through others and through accelerated learning. Support them and encourage them to move across the enterprise.
-Tell people where they stand. Share feedback often. Recognize what they are doing well, and coach them on how to be even better. Continuous coaching is a gift. It takes the guesswork out of performance. Feedback shows you care enough to help others adapt and grow. Track feedback you provide, ensuring feedback is distributed evenly across the team. Separate recognition from constructive feedback, so a job well done can stand on its own.
-Retain talent in the enterprise. Losing talent is costly. Feedback, rewards, development experiences and growth opportunities all combine to engage and retain people in the enterprise. Lead with integrity. If there is someone not performing, address issues directly and with compassion. Refrain from passing on low-performing talent.
+"Ask team members what they love doing and what they dislike."
+"Learn about their career goals and aspirations."
+"Support their interests, help them thrive, and acknowledge their successes individually."
+
+Managers who see themselves as talent developers take it seriously.
+They look for ways to cultivate rich experiences to help others grow.
+They import and export talent, and hoarding talent is not in their vocabulary.
+People want to work for them because they know they will learn through stretch experiences.
+Being a talent steward benefits you, your team, and the organization.
 
 
+Spot and help grow the potential in your team.
+Potential means they can succeed in different leadership roles.
+High-potential leaders can adapt to new teams and roles.
+Your job is to guide them through special assignments and learning.
+Encourage them to explore different parts of the organization.
+
+
+Tell people how they're doing and do it often.
+Recognize their strengths and offer guidance for improvement.
+Regular coaching removes uncertainty about performance.
+Feedback demonstrates your commitment to their growth.
+Keep a record of the feedback to ensure fairness.
+Separate praise from constructive feedback so achievements are clear.
+
+
+
+Keep your talented people in the company.
+Losing them can be costly.
+Engage and retain them with feedback, rewards, and growth opportunities.
+Be an honest leader.
+Address performance issues directly and compassionately.
+Don't pass on low-performing team members.
