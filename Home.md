@@ -1,0 +1,1 @@
+Ask team members: What do you love doing? What do you loathe doing? What are your career goals? How can I support you? Some people prefer to build their subject matter expertise, others prefer to lead others. Make it a point to know each individual's aspirations and help them find opportunities to thrive. Recognize successes frequently and individually
