@@ -1,6 +1,6 @@
-Checking emails late at night sets an example for your team.
-Even if you promote reasonable work hours, your actions matter.
-Encourage your staff to unplug by doing it yourself.
-Put your phone out of reach to avoid constantly checking it.
-Give yourself a break from email during vacations.
-Set clear "plugged in" times and commit to working within those boundaries.
+Make sure to set aside time each day for mindfulness.
+If you're new to mindfulness, start with a 30-day commitment.
+Begin with as little as five minutes to practice quieting your mind and improving focus.
+Gradually introduce small changes that easily fit into your daily routine.
+After 30 days, assess if you feel more composed, think more clearly, make better decisions, and manage your emotions effectively.
+If you notice improvement, consider committing to another 30 days.
