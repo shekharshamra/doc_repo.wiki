@@ -1,7 +1,5 @@
-We all have different reasons for feeling anxious.
-Triggers are the things that make us stressed or anxious, like thoughts, feelings, or events.
-These triggers often come from our past and can be linked to bad experiences.
-It's essential to recognize and identify these triggers; they can be a person, a look on someone's face, or even a specific smell.
-Once you've pinpointed your triggers, create strategies to deal with them.
-Strategies can include counting to 10, taking a walk, writing down your feelings, asking a question, or removing yourself from the situation.
-By developing ways to manage your triggers, you can prevent them from affecting your reputation and well-being.
+Do you like to wake up early, or do you prefer staying up late?
+Pay attention to your body's natural energy rhythms and appreciate them.
+Work on your most important tasks when your energy is at its highest.
+Save routine and less demanding work for times when your energy is lower.
+Make sure to take short breaks during the day to recharge your energy levels.
