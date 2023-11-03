@@ -1,7 +1,7 @@
-Remember the importance of being mindful.
-Our minds often think faster than we talk, which can lead to distraction.
-Mindfulness involves being fully aware of the present moment and what's happening.
-To stay focused, create habits like taking notes and asking questions.
-When others are speaking, avoid thinking about other things.
-At the start of a meeting, set a specific goal for what you want to learn or understand.
-Maintain your focus until you've gained the insights you were seeking.
+Build habits to reduce stress in your life.
+Activities like journaling, yoga, mindfulness, and exercise can help.
+Find one that you like and make it a regular part of your routine.
+These stress-relief activities work best when you do them consistently.
+Commit to one and practice it three to four times a week for a month.
+Evaluate the results to see how it's helping you.
+Don't hesitate to talk to others to learn how they manage stress.
