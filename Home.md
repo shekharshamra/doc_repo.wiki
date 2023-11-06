@@ -1,4 +1,1 @@
-1.	I was able to retain the 100% talent, so I acquired 0% attrition rate this time.
-2.	Under the proactive leadership, I was able to set the challenging goal for the team & also made sure to have regular 1:1 check-in every week to discuss the progress of there goal and provided the consistent feedback and appreciated their work.
-3.	I kept challenging team to find the opportunity for process improvement & reduce human errors and with this we was able to close many innovative idea with recurring saving of
-4.	. Under working with Strong leadership & with CLL Practice growth mindset , I was able to develop positive work environment within team & which further helped on contributing great work for onboarding high quality data for Splunk & helped in delivering the business goals & many automations.
+0
